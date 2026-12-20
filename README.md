@@ -14,7 +14,7 @@ The focus is on:
 
 ## Roadmap & Progress
 
-- [ ] Stage 0 – Setup & Basics
+- [x] Stage 0 – Setup & Basics
 - [ ] Stage 1 – Variables, Types & Operators
 - [ ] Stage 2 – Conditions & Decision Making
 - [ ] Stage 3 – Loops & Repetition
