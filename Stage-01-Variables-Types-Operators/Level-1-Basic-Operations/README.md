@@ -15,4 +15,4 @@ This level focuses on building a strong foundation in Python through basic arith
 - [x] Bill with Tax
 - [x] Rupees to Paise
 
-**Status:** Completed ✅
+
