@@ -4,13 +4,13 @@ This level focuses on using basic conditional statements to make simple decision
 
 ## Problems
 
-- [ ] Determine Whether a Number Is Positive, Negative or Zero
-- [ ] Determine Whether an Integer Is Even or Odd
-- [ ] Check Whether a Person Is Eligible to Vote
-- [ ] Check Whether a Number Is Divisible by 5
-- [ ] Determine the Larger of Two Numbers
-- [ ] Check Whether a Character Is a Vowel
-- [ ] Check Whether a Number Is a Multiple of 10
-- [ ] Check Whether a Student Has Passed or Failed
-- [ ] Check Whether a Number Is Within a Given Range
-- [ ] Check Whether a Character Is Uppercase or Lowercase
+- [x] Determine Whether a Number Is Positive, Negative or Zero
+- [x] Determine Whether an Integer Is Even or Odd
+- [x] Check Whether a Person Is Eligible to Vote
+- [x] Check Whether a Number Is Divisible by 5
+- [x] Determine the Larger of Two Numbers
+- [x] Check Whether a Character Is a Vowel
+- [x] Check Whether a Number Is a Multiple of 10
+- [x] Check Whether a Student Has Passed or Failed
+- [x] Check Whether a Number Is Within a Given Range
+- [x] Check Whether a Character Is Uppercase or Lowercase
