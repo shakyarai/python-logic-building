@@ -15,8 +15,8 @@ The focus is on:
 ## Roadmap & Progress
 
 - [x] Stage 0 – Setup & Basics
-- [ ] Stage 1 – Variables, Types & Operators
-- [ ] Stage 2 – Conditions & Decision Making
+- [x] Stage 1 – Variables, Types & Operators
+- [x] Stage 2 – Conditions & Decision Making
 - [ ] Stage 3 – Loops & Repetition
 - [ ] Stage 4 – Functions
 - [ ] Stage 5 – Strings & Character Logic
