@@ -4,15 +4,15 @@ This level focuses on understanding loops, controlling repetition, and performin
 
 ## Problems
 
-- [ ] Print Numbers from 1 to 50
-- [ ] Print Numbers from 50 to 1
-- [ ] Print Every Second Number from 2 to 100
-- [ ] Print Multiples of 5 up to 100
-- [ ] Print the First N Positive Integers
-- [ ] Calculate the Sum from 1 to N
-- [ ] Sum of Even Numbers up to N
-- [ ] Sum of Odd Numbers up to N
-- [ ] Generate a Multiplication Table
-- [ ] Calculate N!
+- [x] Print Numbers from 1 to 50
+- [x] Print Numbers from 50 to 1
+- [x] Print Every Second Number from 2 to 100
+- [x] Print Multiples of 5 up to 100
+- [x] Print the First N Positive Integers
+- [x] Calculate the Sum from 1 to N
+- [x] Sum of Even Numbers up to N
+- [x] Sum of Odd Numbers up to N
+- [x] Generate a Multiplication Table
+- [x] Calculate N!
 
 **Total Problems:** 10
