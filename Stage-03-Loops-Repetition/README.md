@@ -12,8 +12,8 @@ This stage focuses on repetition and loop-based problem-solving in Python. It in
 - `continue`
 
 ## Progress
-- [ ] Level 1 — Loop Control
-- [ ] Level 2 — Number Logic with Loops
+- [x] Level 1 — Loop Control
+- [x] Level 2 — Number Logic with Loops
 - [ ] Level 3 — Number Problem Solving
 - [ ] Level 4 — Loop + Condition Combinations
 **Total Problems:** 40
